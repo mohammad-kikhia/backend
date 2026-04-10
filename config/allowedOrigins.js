@@ -4,7 +4,7 @@ const allowedOrigins = [
   "http://localhost:3500",
   "http://localhost:3000",
   "http://localhost:8080",
-  "https://backend-production-ad844.up.railway.app/",
+  "https://backend-production-ad844.up.railway.app",
 ];
 
 module.exports = allowedOrigins;
